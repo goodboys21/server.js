@@ -15,7 +15,7 @@ async function uploadToClugo(buffer, originalName) {
   const tokenJson = await tokenRes.json();
   const token = tokenJson.token;
 
-  const random = Array.from({ length: 5 }, () =>
+  const random = Array.from({ length: 12 }, () =>
     "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
       .charAt(Math.floor(Math.random() * 62))
   ).join("");
